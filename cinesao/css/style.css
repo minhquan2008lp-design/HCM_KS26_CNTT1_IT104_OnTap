@@ -1,0 +1,554 @@
+/* CineSao – style.css. Viết tại các chỗ HOAN_THIEN, sửa tại SUA_LOI. Phần "Có sẵn" không cần sửa. */
+
+/* ===== Mục 4.5: box-sizing cho mọi phần tử ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* ===== Mục 4.4: định dạng chung ===== */
+body {
+  margin: 0;
+  font-family: Verdana, Geneva, sans-serif;
+  color: #e2e8f0;
+  line-height: 1.6;
+  background-color: #0f172a;
+}
+
+h1 {
+  color: #ffffff;
+  font-size: 2.75rem;
+}
+
+.site-footer a {
+  color: #f59e0b;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}
+
+.btn-primary {
+  padding: 0.625rem 1.25rem;
+  border-radius: 999px;
+  background-color: #e11d48;
+  color: #ffffff;
+}
+
+.site-header .main-nav a {
+  color: #cbd5e1;
+  text-decoration: none;
+}
+
+.site-header .main-nav a.active {
+  color: #f59e0b;
+}
+
+.section-title {
+  color: #f8fafc;
+  font-size: 1.75rem;
+}
+
+/* ===== Mục 4.5: Box Model và Position ===== */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.movie-card {
+  flex: 1 1 calc((100% - 2.5rem) / 3);
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  background-color: #1e293b;
+}
+
+.poster {
+  position: relative;
+  overflow: hidden;
+  background-color: #1e293b;
+}
+
+.age {
+  padding: 0.125rem 0.5rem;
+  border-radius: 4px;
+  background-color: #f59e0b;
+  color: #111827;
+  font-size: 0.75rem;
+  font-weight: 700;
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+}
+
+.ribbon {
+  padding: 0.125rem 0.625rem;
+  border-radius: 999px;
+  background-color: #e11d48;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background-color: #020617;
+  border-bottom: 1px solid #1e293b;
+}
+
+.sidebar {
+  position: sticky;
+  top: 5.5rem;
+  align-self: flex-start;
+  flex: 0 0 300px;
+  min-width: 0;
+}
+
+/* ===== Mục 4.6: Flexbox ===== */
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 0;
+}
+
+.logo {
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #e11d48;
+}
+
+.main-nav ul {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hero-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.hero-img {
+  flex: 0 1 45%;
+  width: 45%;
+  height: auto;
+}
+
+.layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.content {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.movie-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.movie-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.footer-col {
+  flex: 1 1 200px;
+}
+
+/* ===== Có sẵn: bảng, form, chân trang, trang trí (không chấm điểm, không cần sửa) ===== */
+h1,
+h2,
+h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.25;
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.btn-ghost {
+  padding: 0.625rem 1.25rem;
+  border: 1px solid #475569;
+  border-radius: 999px;
+  color: #e2e8f0;
+}
+
+.site-header {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+}
+
+.hero {
+  padding: 3rem 0;
+  background-color: #111827;
+  border-bottom: 1px solid #1e293b;
+}
+
+.eyebrow {
+  display: inline-block;
+  margin: 0 0 0.75rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  background-color: #1e293b;
+  color: #f59e0b;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  margin: 0 0 1rem;
+}
+
+.hero-sub {
+  margin: 0 0 1.5rem;
+  color: #94a3b8;
+}
+
+.hero-actions .btn {
+  margin-right: 0.75rem;
+}
+
+.hero-img {
+  display: block;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+.layout {
+  padding: 2.5rem 0;
+}
+
+.section-title {
+  margin: 0 0 1.25rem;
+}
+
+#lich-chieu {
+  margin-top: 3rem;
+  overflow-x: auto;
+}
+
+.movie-card {
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.poster img {
+  display: block;
+  width: 100%;
+}
+
+.movie-body {
+  padding: 1rem;
+}
+
+.movie-body h3 {
+  margin: 0 0 0.5rem;
+  color: #ffffff;
+  font-size: 1.125rem;
+}
+
+.movie-meta {
+  margin-bottom: 1rem;
+  color: #94a3b8;
+  font-size: 0.875rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #111827;
+  font-size: 0.9375rem;
+}
+
+#lich-chieu .showtime-table {
+  min-width: 0;
+  table-layout: fixed;
+  font-size: 0.6875rem;
+  line-height: 1.35;
+}
+
+caption {
+  margin-bottom: 0.75rem;
+  color: #94a3b8;
+  text-align: left;
+}
+
+#lich-chieu .showtime-table caption {
+  margin-bottom: 0.5rem;
+}
+
+th,
+td {
+  padding: 0.625rem 0.75rem;
+  border: 1px solid #334155;
+  text-align: center;
+}
+
+#lich-chieu .showtime-table th,
+#lich-chieu .showtime-table td {
+  padding: 0.375rem 0.45rem;
+}
+
+#lich-chieu .showtime-table thead tr:first-child th:first-child {
+  width: 38%;
+}
+
+#lich-chieu .showtime-table thead tr:first-child th:nth-child(2) {
+  width: 21%;
+}
+
+thead th {
+  background-color: #1e293b;
+  color: #f8fafc;
+}
+
+#lich-chieu .showtime-table thead th {
+  font-weight: 700;
+}
+
+tbody th {
+  color: #f59e0b;
+  text-align: left;
+}
+
+#lich-chieu .showtime-table tbody th {
+  font-weight: 700;
+}
+
+tfoot td {
+  color: #94a3b8;
+  font-style: italic;
+  text-align: left;
+}
+
+.promo {
+  padding: 1.25rem;
+  border-left: 4px solid #e11d48;
+  border-radius: 8px;
+  background-color: #1e293b;
+}
+
+.promo h2 {
+  margin: 0 0 0.75rem;
+  color: #ffffff;
+  font-size: 1.25rem;
+}
+
+.promo ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.newsletter {
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  border: 1px solid #334155;
+  border-radius: 8px;
+}
+
+.newsletter label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.newsletter input,
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #475569;
+  border-radius: 6px;
+  background-color: #0f172a;
+  color: #e2e8f0;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.newsletter input {
+  width: 100%;
+  margin-bottom: 0.75rem;
+}
+
+.newsletter button,
+.booking-form button {
+  padding: 0.625rem 1.5rem;
+  border: 0;
+  border-radius: 999px;
+  background-color: #e11d48;
+  color: #ffffff;
+  font-family: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.booking-form fieldset {
+  margin: 0 0 1.5rem;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  background-color: #111827;
+}
+
+.booking-form legend {
+  padding: 0 0.5rem;
+  background-color: #111827;
+  color: #f59e0b;
+  font-weight: 700;
+}
+
+.booking-form label {
+  display: inline-block;
+  min-width: 9rem;
+}
+
+.booking-form input[type="radio"] + label,
+.booking-form input[type="checkbox"] + label {
+  min-width: 0;
+  margin-right: 1.25rem;
+}
+
+.booking-form input[type="text"],
+.booking-form input[type="email"],
+.booking-form input[type="tel"],
+.booking-form textarea {
+  width: 100%;
+}
+
+.booking-form button[type="reset"] {
+  margin-left: 0.75rem;
+  border: 1px solid #475569;
+  background-color: transparent;
+}
+
+.site-footer {
+  margin-top: 2rem;
+  padding: 2.5rem 0 1rem;
+  background-color: #020617;
+  border-top: 1px solid #1e293b;
+  color: #94a3b8;
+}
+
+.site-footer h3 {
+  margin: 0 0 0.5rem;
+  color: #ffffff;
+}
+
+.copyright {
+  margin: 1.5rem 0 0;
+  font-size: 0.8125rem;
+  text-align: center;
+}
+
+/* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
+@media (max-width: 1023px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .content,
+  .sidebar {
+    width: 100%;
+  }
+
+  .movie-card {
+    flex-basis: calc((100% - 1.25rem) / 2);
+  }
+
+  .sidebar {
+    position: static;
+    flex: 0 0 auto;
+  }
+}
+
+@media (max-width: 767px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .main-nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1rem;
+  }
+
+  .hero-inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.5rem;
+  }
+
+  .hero {
+    padding: 2rem 0;
+  }
+
+  .hero-img {
+    flex-basis: auto;
+    width: 100%;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+  }
+
+  .movie-card {
+    flex-basis: 100%;
+  }
+
+  #lich-chieu {
+    overflow-x: auto;
+  }
+
+  #lich-chieu table {
+    min-width: 36rem;
+  }
+}
